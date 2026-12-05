@@ -12,21 +12,21 @@ I build full-stack web apps and AI-assisted data tools. As a Software Developmen
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **Office Support Desk** | Help desk with Gemini AI ticket triage, SLA tracking with automatic escalation, workload-based auto-assignment, similar-solved-ticket suggestions and anonymous grievances | React, Redux Toolkit, Node.js, Express, MongoDB, Gemini | [Live](office-support-desk.onrender.com/) · [Code](https://github.com/harshdeep-5911/Office-Support-Desk) |
+| **Office Support Desk** | Help desk with Gemini AI ticket triage, SLA tracking with automatic escalation, workload-based auto-assignment, similar-solved-ticket suggestions and anonymous grievances | React, Redux Toolkit, Node.js, Express, MongoDB, Gemini | [Live](https://office-support-desk.onrender.com) · [Code](https://github.com/harshdeep-5911/Office-Support-Desk) |
 | **Skill-Link** | Skill-exchange platform where members trade services for credits held in escrow, with real-time chat, reviews and email OTP verification | React, Node.js, Express, MongoDB, Socket.IO | [Live](https://skill-link-f1l5.onrender.com) · [Code](https://github.com/harshdeep-5911/Skill-Exchange) |
-| **CounterQuote** | Draw a countertop (straight, L or U) and get an itemised quote; one pricing engine shared by browser and server, PDF quotes, 38 tests | TypeScript, React, Express, SQLite, Vitest | [Live](https://counterquote.onrender.com/) |
-| **SuperBike Rental** | Bike rental front end with accounts, booking history and time-slot pricing, covered by 76 tests | React, React Router, Jest | [Live](superbike-rental.onrender.com/) · [Code](https://github.com/harshdeep-5911/SuperBike-Rental) |
+| **CounterQuote** | Draw a countertop (straight, L or U) and get an itemised quote; one pricing engine shared by browser and server, PDF quotes, 38 tests | TypeScript, React, Express, SQLite, Vitest | [Live](https://counterquote.onrender.com) · [Code](https://github.com/harshdeep-5911/CounterQuote) |
+| **SuperBike Rental** | Bike rental front end with accounts, booking history and time-slot pricing, covered by 76 tests | React, React Router, Jest | [Live](https://superbike-rental.onrender.com) · [Code](https://github.com/harshdeep-5911/SuperBike-Rental) |
 
 ---
 
 ## Tech
 
-**Languages:** Python, JavaScript, TypeScript, SQL, Java
-**Backend:** Node.js, Express, FastAPI, REST APIs
-**Frontend:** React, Redux Toolkit
-**Databases:** PostgreSQL, Oracle, MongoDB, MySQL, SQLite
-**AI & cloud:** Azure OpenAI, Gemini API, Azure Key Vault
-**DevOps & tools:** Docker, Kubernetes, Jenkins, Git, Postman
+- **Languages:** Python, JavaScript, TypeScript, SQL, Java
+- **Backend:** Node.js, Express, FastAPI, REST APIs
+- **Frontend:** React, Redux Toolkit
+- **Databases:** PostgreSQL, Oracle, MongoDB, MySQL, SQLite
+- **AI & cloud:** Azure OpenAI, Gemini API, Azure Key Vault
+- **DevOps & tools:** Docker, Kubernetes, Jenkins, Git, Postman
 
 ---
 

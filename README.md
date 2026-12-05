@@ -1,61 +1,33 @@
-# Hi, I'm Harshdeep Singh 👋
+# Harshdeep Singh
 
-I'm a **Web Developer** passionate about building scalable and efficient software solutions.  
-Currently exploring cutting-edge technologies and working on exciting projects using MERN Stack.
+**Software Engineer · Full-stack & Data** · Punjab, India
 
-## Hello, Nice to Meet You !!
+I build full-stack web apps and AI-assisted data tools. As a Software Development Intern at **Lumen Technologies** (Feb–Nov 2026), I built an AI-powered data reconciliation platform across 7 enterprise data sources and a Dead-Letter Queue remediation agent that saved an estimated 200+ engineering hours in a quarter.
 
-```
-████████████████████████████████████████████████████████████  ██╗  ██╗███████╗██╗     ██╗      ██████╗
-████████████████████████████████████████████████████████████  ██║  ██║██╔════╝██║     ██║     ██╔═══██╗
-███████████████████████████████████`.        ╙██████████████  ███████║█████╗  ██║     ██║     ██║   ██║
-████████████████████████████████▀  ¿▓▓▓▓▓▓▓▓▄/ "████████████  ██╔══██║██╔══╝  ██║     ██║     ██║   ██║
-██████████████████████████████▀.  ▓▓▓▓▓▓▓▓▓▓▓▓   ▐██████████  ██║  ██║███████╗███████╗███████╗╚██████╔╝▄█╗
-██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓  ` ██████████  ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝ ╚═╝
-██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓   ▄██████████
-▀██████████████████████████████▌  ▀▀▓▓▓▓▓▓▓▌╓╖. ████████████  ███╗   ██╗██╗ ██████╗███████╗  ████████╗ ██████╗
-█▄▀██████████████████████████████▄ ╩╦╙▀▀▀▀▀ ╣`,█████████████  ████╗  ██║██║██╔════╝██╔════╝  ╚══██╔══╝██╔═══██╗
-▄▀█▄╙█████████████████████▀▀▀▀█████▄▄ .... ,▄███████▀███████  ██╔██╗ ██║██║██║     █████╗       ██║   ██║   ██║
-██▄▀█▄╙█████████████████▀  ╪╢%╦══~╓,└ ╚▒▒▒ ╙▀|,╓╓═╤H   ▀████  ██║╚██╗██║██║██║     ██╔══╝       ██║   ██║   ██║
-█▀▀▀-▀█▌▄▀█████████████   ║▒▒▒▒▒▒▒▒▒▒╢╦ ╘ -╣▒▒▒▒▒▒▒▒▒╢╕   ▀█  ██║ ╚████║██║╚██████╗███████╗     ██║   ╚██████╔╝
-██▄▀██└║▄▄▄████████████▄          ═╕╕╕╕╕═╕═══════       ▄▄▄▄  ╚═╝  ╚═══╝╚═╝ ╚═════╝╚══════╝     ╚═╝    ╚═════╝
-████▄▀█▌║███  ████████▌         ╕   ╩▒▒▒▒▒▒▒▒▒Ñ          ███
-██████▌Ö▓▌   ▀██████████`╔▒▒╣ █ ▒▒m   ╚▒╢▒▒▒╩ -╣▒ ▌ ▒▒▒ ████  ███╗   ███╗███████╗███████╗████████╗  ██╗   ██╗ ██████╗ ██╗   ██╗
-████ -"" ∞╙,▀.╙▀███████╜ ▒▒▒ ▄█ Ñ   -   S.  ═▒▒▒▒ █ ║▒▒╕└███  ████╗ ████║██╔════╝██╔════╝╚══██╔══╝  ╚██╗ ██╔╝██╔═══██╗██║   ██║
-████████▄ -«   ∞▄.▀",╓═     ╒██   ═╣▒▒ `Ñ╛        █▌ ▒▒▒ ███  ██╔████╔██║█████╗  █████╗     ██║      ╚████╔╝ ██║   ██║██║   ██║
-█████████▌ º     ╤╣▒╣╩^",▄▄███▀  ▒▒╣"     ''''''' ▀▀     `██  ██║╚██╔╝██║██╔══╝  ██╔══╝     ██║       ╚██╔╝  ██║   ██║██║   ██║
-█████████  ▌       ▄▄████████─         ---------    L'▒▒▒ ██  ██║ ╚═╝ ██║███████╗███████╗   ██║        ██║   ╚██████╔╝╚██████╔╝
-▀▀▀▀▀▀▀▀▀▀▀▀▀-     ▀▀▀▀▀▀▀▀▀▀       '╧╧╧╧╧╧╧╧╧`     ╚ ╧╧╧- ▀  ╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝        ╚═╝    ╚═════╝  ╚═════╝
-```
-
-<br><br>     
-
-
-## 💻 Tech Stack
-
-- **Languages:** JavaScript, Python, Java  
-- **Frameworks:** React, Node.js, Django  
-- **Tools & Platforms:** Git, Docker, AWS, VS Code  
+📄 [Resume](RESUME_LINK) · 💼 [LinkedIn](https://linkedin.com/in/harshdeep-singh-5911-) · ✉️ harshdeep7230@gmail.com · 🧩 [LeetCode](https://leetcode.com/u/singhharshdeep723/)
 
 ---
 
-## 🚀 Projects
+## Featured projects
 
-- [Skill-Link](https://github.com/harshdeep-5911/Skill-Exchange) — • Engineered a full-stack MERN application that enables professionals to exchange services through a skillbased credit system. Implemented features such as real-time chat (Socket.IO), service request system, skill credit system, and dynamic profiles.
-- [Office-Management-System](https://github.com/harshdeep-5911/Office-Management-System) — • Designed and developed an Office Management System with modules for Ticket Management, Helpdesk Management, and Grievance Management.  
-- [Superbike_Rental_Hub](https://github.com/harshdeep-5911/Superbike_Rental_Hub) — • Developed a dynamic motorcycle rental platform that allows users to search, book, and manage rentals with a clean and responsive UI. Prioritized user convenience, safety, and reliability.  
-
----
-
-## 📫 How to reach me
-
-- Email: harshdeep7230@gmail.com 
-- LinkedIn: [linkedin.com/in/harshdeep-5911](https://linkedin.com/in/harshdeep-singh-5911-)  
-- Leetcode: [@singhharshdeep723](https://leetcode.com/u/singhharshdeep723/)  
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Office Support Desk** | Help desk with Gemini AI ticket triage, SLA tracking with automatic escalation, workload-based auto-assignment, similar-solved-ticket suggestions and anonymous grievances | React, Redux Toolkit, Node.js, Express, MongoDB, Gemini | [Live](office-support-desk.onrender.com/) · [Code](https://github.com/harshdeep-5911/Office-Support-Desk) |
+| **Skill-Link** | Skill-exchange platform where members trade services for credits held in escrow, with real-time chat, reviews and email OTP verification | React, Node.js, Express, MongoDB, Socket.IO | [Live](https://skill-link-f1l5.onrender.com) · [Code](https://github.com/harshdeep-5911/Skill-Exchange) |
+| **CounterQuote** | Draw a countertop (straight, L or U) and get an itemised quote; one pricing engine shared by browser and server, PDF quotes, 38 tests | TypeScript, React, Express, SQLite, Vitest | [Live](https://counterquote.onrender.com/) |
+| **SuperBike Rental** | Bike rental front end with accounts, booking history and time-slot pricing, covered by 76 tests | React, React Router, Jest | [Live](superbike-rental.onrender.com/) · [Code](https://github.com/harshdeep-5911/SuperBike-Rental) |
 
 ---
 
+## Tech
+
+**Languages:** Python, JavaScript, TypeScript, SQL, Java
+**Backend:** Node.js, Express, FastAPI, REST APIs
+**Frontend:** React, Redux Toolkit
+**Databases:** PostgreSQL, Oracle, MongoDB, MySQL, SQLite
+**AI & cloud:** Azure OpenAI, Gemini API, Azure Key Vault
+**DevOps & tools:** Docker, Kubernetes, Jenkins, Git, Postman
 
 ---
 
-⭐ Feel free to explore my repositories and connect with me!
+<sub>Live demos run on free hosting, so the first load can take up to a minute while the server wakes up.</sub>

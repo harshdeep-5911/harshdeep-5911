@@ -1,8 +1,10 @@
-# Harshdeep Singh
+# Harshdeep Singh 
 
-**Software Engineer · Full-stack & Data** · Punjab, India
+**Software Engineer · Full-stack & Data** · India
 
 I build full-stack web apps and AI-assisted data tools. As a Software Development Intern at **Lumen Technologies** (Feb–Nov 2026), I built an AI-powered data reconciliation platform across 7 enterprise data sources and a Dead-Letter Queue remediation agent that saved an estimated 200+ engineering hours in a quarter.
+
+📑 [Portfolio](https://harshdeep-portfolio.onrender.com)
 
 📄 [Resume](RESUME_LINK) · 💼 [LinkedIn](https://linkedin.com/in/harshdeep-singh-5911-) · ✉️ harshdeep7230@gmail.com · 🧩 [LeetCode](https://leetcode.com/u/singhharshdeep723/)
 
